@@ -3,7 +3,7 @@
  "package": "serpapi",
  "version": "1.0.0",
  "title": "مكتبة serpapi للغة APL",
- "description": "مكتبة serpapi للغة APL. كلمات عربية للغة APL تلف حزمة serpapi.",
+ "description": "جلب نتائج محرّكات البحث عبر SerpApi بأسماء عربية: الاستعلامات والحساب.",
  "entry": "serpapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
